@@ -7,9 +7,12 @@ Cybersecurity analyst (Penn State, B.S. Cybersecurity Analytics & Operations, De
 - [**invoice-guard**](https://github.com/maiaantelo/invoice-guard): case study and clean-room demo of AI-assisted accounts payable for a food manufacturer (Business Central, Azure AI)
 - [**mental-lens**](https://github.com/maiaantelo/mental-lens): multimodal (text, voice, vision) stress-detection prototype
 - [**DonorNet**](https://github.com/maiaantelo/DonorNet): validated health-data pipeline with clinical flags
+- [**etika-asignaciones**](https://github.com/maiaantelo/etika-asignaciones): internal web app (Next.js, TypeScript, PostgreSQL, Google sign-in limited to company accounts) that assigns recruiting processes fairly across a consulting firm's partners
 
-**Experience:** Morski Brands / Penn Food Corporation (AI & automation, with TitleTownTech and the Microsoft AI Co-Innovation Lab) · Penn State IST research (multimodal AI security) · IBM watsonx research cohort · Secure-coding TA
+**Experience:** Morski Brands / Penn Food Corporation (AI & automation; developer on a project with TitleTownTech and the Microsoft AI Co-Innovation Lab) · Penn State IST research (multimodal AI security) · IBM watsonx research cohort · Intro Java TA
+
+**Outside work:** running, cycling, lifting
 
 **Tools:** Python · Java · SQL · AL / Business Central · Azure DevOps · Wireshark · Nmap · Splunk · Kali Linux
 
-🌐 [maiaantelo.github.io](https://maiaantelo.github.io) · ✉️ mba6105@psu.edu
+🌐 [maiaantelo.github.io](https://maiaantelo.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/maia-antelo-982937291/) · ✉️ mba6105@psu.edu
